@@ -31,7 +31,8 @@ A **Minecraft** mod for **NeoForge** that introduces a balanced, industrial-styl
 
 Aside from the required core **X in Tech** mod, **X in Tech: Disintegrator** works seamlessly with any Forge Energy (FE) compatible power source.Pairing it with my other balanced, industrial-style modular mods to build a cohesive tech ecosystem:
 
-* **⚡ X in Tech: Generators** ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/xintech-generators)) - A balanced lineup of Forge Energy (FE) generators - recharge your **Disintegrator** directly using the various generators available in the mod via their built-in charging slots.
+* **⚡ X in Tech: Generators** ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/xintech-generators)) - Forge Energy (FE) generators to power your tools, equipment, energy storage, machines, factories, and tech setups.
+* **📦 X in Tech: Storage & Transporters** ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/xintech-storage-transporters)) - Storage containers and Transporters (Pipes) to manage items, fluids, and Forge Energy (FE) for your tools, equipment, energy storage, machines, factories, and tech setups.
 
 ---
 
